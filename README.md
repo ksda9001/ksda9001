@@ -1,42 +1,47 @@
-![ksda9001 — Small software, useful by design](assets/portfolio.svg)
+![ksda9001 — Connected software across devices](assets/portfolio.svg)
 
-# Hi, I'm しのび (ksda9001)
+# しのび · ksda9001
 
-I build practical software, browser-based creative tools and experiments for Windows and Android. Here is a short guide to the projects worth trying first.
+Full-stack developer building cross-platform applications, distributed systems, real-time collaboration and developer infrastructure.
 
-我喜欢把有趣的想法做成能实际使用的小工具、网页应用和桌面软件。这里是我的项目精选，文档尽量提供中英文版本。
+全栈开发者，专注跨平台客户端、实时通信、边缘计算、网络协议与开发者基础设施。
 
-## Start here / 先来试试
+[Personal repositories](https://github.com/ksda9001?tab=repositories) · [NornsInteractive](https://github.com/NornsInteractive)
 
-| Project | What you can do | Links |
-| --- | --- | --- |
-| **Discfile · Y2K Blog Kit** | Five Y2K-inspired, responsive blog templates with posts, search and downloadable sources. 五套可独立部署的千禧风博客。 | [Live gallery](https://ksda9001.github.io/Y2K-Blog-Templates-Codex/) · [Source](https://github.com/ksda9001/Y2K-Blog-Templates-Codex) |
-| **Y2K Blog Atlas** | Five alternate single-file HTML blog templates. 五种独立单文件模板。 | [Live gallery](https://ksda9001.github.io/Y2K-Blog-Templates/) · [Source](https://github.com/ksda9001/Y2K-Blog-Templates) |
-| **Realistic Minesweeper** | A 3D grass-field Minesweeper for web, Windows and Android. 草地扫雷。 | [Source & build guide](https://github.com/ksda9001/minesweeper) |
+## Featured engineering projects / 核心工程作品
 
-## Collaborative web tools / 协作工具
+### NornsInteractive · Cross-platform & distributed systems
 
-| Project | Purpose |
+Selected public organization repositories, ordered by technical scope and engineering depth. / 组织公开项目精选，按工程复杂度排序。
+
+| Project / 项目 | Engineering focus / 技术亮点 |
 | --- | --- |
-| [Painter Online](https://github.com/ksda9001/Painter_Online) | Paint-inspired shared canvas, shapes, brushes, selection and PNG export. 多人共享画板。 |
-| [Clipboard Online](https://github.com/ksda9001/Clipboard_Online) | An intentionally minimal shared text sheet backed by Cloudflare Pages/KV. No login and no encryption; use only for non-sensitive text. 极简共享剪贴簿。 |
-| [Group Chat](https://github.com/ksda9001/Group_Chat) | Self-hosted Flutter chat with WebSocket rooms on Cloudflare Durable Objects. 自托管跨平台聊天室。 |
+| [**Valhalla**](https://github.com/NornsInteractive/valhalla) | Cross-platform server management: SSH/SFTP, Docker and systemd, remote AI-agent sessions via ACP, NAS media integration. / 跨平台远程运维平台，整合终端、容器、文件与 Agent。 [Releases](https://github.com/NornsInteractive/valhalla/releases) |
+| [**Eir**](https://github.com/NornsInteractive/Eir) | Flutter + WebRTC P2P media synchronization, on-demand file transfer over DataChannel, screen sharing and signaling. / 跨端同步观影与实时投屏，包含媒体传输和信令。 [Releases](https://github.com/NornsInteractive/Eir/releases) |
+| [**Yggdrasil**](https://github.com/NornsInteractive/yggdrasil) | Edge application distribution infrastructure: Workers, D1, R2, release channels, HTTP Range downloads, multipart uploads and MCP tooling. / 边缘应用版本发布、文件分发及 MCP 工具链。 |
+| [**Idavoll**](https://github.com/NornsInteractive/Idavoll) | Server-authoritative multiplayer drawing game with room state, reconnect snapshots, scoring, D1/R2 persistence and WebRTC voice. / 服务端权威房间状态、实时协作、断线恢复、计分和语音。 |
+| [**OmniTune**](https://github.com/NornsInteractive/OmniTune) | Flutter music client for remote libraries, multi-protocol sources, caching, playback queues and metadata. / 多协议远程音乐库、媒体缓存与播放状态管理。 [Releases](https://github.com/NornsInteractive/OmniTune/releases) |
+| [**CmdDock**](https://github.com/NornsInteractive/CmdDock) | Native Windows 11 widget integration using .NET, WinUI 3, COM widget providers, script execution and MSIX packaging. / Windows 原生小组件、COM 接入、多引擎脚本执行及打包。 |
+| [**ZK Chat**](https://github.com/NornsInteractive/zk-chat) | Experimental browser cryptography and ephemeral group messaging with Web Crypto, sender keys, signatures and Cloudflare Durable Objects. / 浏览器密码学与临时群聊协议实验；不代表独立安全审计。 |
 
-## Everyday utilities / 实用工具
+### Personal repositories / 个人工程项目
 
-- [DeepThink (tomato_clock)](https://github.com/ksda9001/tomato_clock) — Android focus timer, tasks and pausable plans, based on OmniBot. 安卓番茄钟与专注助手。
-- [Windows File Copy Benchmark Generator](https://github.com/ksda9001/Windows-File-Copy-Tool-Benchmark-Generator) — Generate synthetic test files for repeatable copy-tool benchmarks. 复制工具基准测试数据集。
-- [Windows Git Proxy Switcher](https://github.com/ksda9001/Windows-Git-Proxy-Switcher) — Quick toggle for user-level Git HTTP(S) proxy configuration. Git 代理设置开关。
-- [驼铃电商导航 / Ecommerce resource directory](https://github.com/ksda9001/Nav) — Hugo-powered directory with categorized links and Pinyin search.
+| Project / 项目 | Engineering focus / 技术亮点 |
+| --- | --- |
+| [**Compass · 指南针**](https://github.com/ksda9001/remoteFI) | Android-to-Android shared-screen remote control for authorized devices, built on RustDesk with embedded EasyTier networking, JNI integration and optional multi-controller gesture arbitration. / 安卓同屏多控、用户态组网与手势仲裁。 Public source snapshot; see build and real-device validation boundaries. |
+| [**DeepThink**](https://github.com/ksda9001/tomato_clock) | Android focus and task assistant based on OmniBot, with background monitoring, pausable schedules, local statistics and optional AI/voice integration. / 后台专注守护、计划暂停、权限管理及可选 AI 接入。 |
+| [**Message · Group Chat**](https://github.com/ksda9001/Group_Chat) | Flutter multi-platform client with WebSocket rooms, Cloudflare Durable Objects, SQLite persistence and server-side room authorization. / 多端统一通信协议、边缘有状态服务和房间管理。 |
+| [**ChatGemini**](https://github.com/ksda9001/ChatGemini) | Python compatibility gateway with SSE streaming, SQLite conversation mapping and Docker deployment. / 非官方 Gemini Web 兼容层，支持流式响应与会话映射；仅用于获准的访问。 |
 
-## Exploring / 探索
+## Engineering interests / 技术方向
 
-JavaScript & TypeScript · Java & Kotlin · Flutter & Dart · C# · Python · Cloudflare Workers / Pages
+`Rust` · `Kotlin` · `Flutter/Dart` · `TypeScript` · `Java` · `C#/.NET` · `Python`  
+WebRTC · WebSocket · SSH/SFTP · MCP/ACP · Cloudflare Workers, Durable Objects, D1 & R2
 
-Some projects are active prototypes or historical experiments. Check each repository's README, dependencies and license before installing or deploying. Where a project is based on another work, its original attribution remains in its repository.
+Each project has its own platform support, release status and license. Check its documentation before deployment; not all targets have been validated, and experimental security designs should not be treated as independently audited. Upstream and derivative work retain their attribution.
 
-部分仓库是早期原型或技术实验。请阅读对应 README、许可证与运行限制；基于上游项目的作品保留原有署名和来源。
+各项目的平台支持、发布状态与许可证独立；请以仓库文档为准。实验性安全设计不等同于独立安全审计；基于上游项目的作品保留原有署名与来源。
 
-**If a project is useful:** a star helps other people discover it, and a clear issue or reproducible bug report helps improve it. Thank you for exploring.
+If a project solves a problem for you, a **Star** helps others discover it. Issues and reproducible feedback are welcome.
 
-如果某个项目对你有帮助，欢迎 Star、提交 Issue 或分享实际使用反馈。
+如果某个项目解决了你的实际问题，欢迎 Star，也欢迎提交可复现的问题与使用反馈。
