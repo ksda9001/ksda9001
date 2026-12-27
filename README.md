@@ -6,7 +6,7 @@ Full-stack developer building cross-platform applications, distributed systems, 
 
 全栈开发者，专注跨平台客户端、实时通信、边缘计算、网络协议与开发者基础设施。
 
-[Personal repositories](https://github.com/ksda9001?tab=repositories) · [NornsInteractive](https://github.com/NornsInteractive)
+[Norns Interactive official website / 官网](https://norns.cc.cd/) · [Personal repositories](https://github.com/ksda9001?tab=repositories) · [NornsInteractive](https://github.com/NornsInteractive)
 
 ## Featured engineering projects / 核心工程作品
 
